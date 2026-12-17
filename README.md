@@ -2,7 +2,7 @@
 
 <!-- Generated distribution: do not edit the mirror. -->
 
-Source snapshot: [a37bddbb9c24efdf77be5d6f1adc5d1c492e977f](https://github.com/llmserde/llmserde-providers/tree/a37bddbb9c24efdf77be5d6f1adc5d1c492e977f/conformance).  
+Source snapshot: [9a772fe13f0c9cf45cf25f31441b646fd666964d](https://github.com/llmserde/llmserde-providers/tree/9a772fe13f0c9cf45cf25f31441b646fd666964d/conformance).  
 Package: `0.1.0`; corpus format: `1`.  
 Fixture index SHA-256: `94c790a311314e77000773bc8e0fecf9736c250c2374cc8aaa53f78c92799620`.  
 Dirty source: `false`. See `SOURCE.json`.
